@@ -49,7 +49,7 @@ DockerHub: https://hub.docker.com/r/ersiliaos/eos21dr
 Docker Architecture:
   - AMD64
   - ARM64
-Apptainer: https://models-sif.s3.eu-north-1.amazonaws.com/eos21dr_v6.sif
+Apptainer: https://models-sif.s3.eu-north-1.amazonaws.com/eos21dr_v1.sif
 Model Size: 180.0
 Environment Size: 7954.0
 Image Size: 3939.13
