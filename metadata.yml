@@ -23,8 +23,7 @@ Output:
 Output Dimension: 10
 Output Consistency: Fixed
 Interpretation: Probability of antimicrobial activity against Acinetobacter 
-  baumannii from 9 ChEMBL-trained sub-models, plus a quality-weighted consensus 
-  score.
+  baumannii from 9 ChEMBL-trained sub-models, plus a consensus score weighted by sub-model performance and training-set size.
 Tag:
   - Gram-negative bacteria
   - ESKAPE
