@@ -23,7 +23,8 @@ Output:
 Output Dimension: 10
 Output Consistency: Fixed
 Interpretation: Probability of antimicrobial activity against Acinetobacter 
-  baumannii from 9 ChEMBL-trained sub-models, plus a consensus score weighted by sub-model performance and training-set size.
+  baumannii from 9 ChEMBL-trained sub-models, plus a consensus score weighted by
+  sub-model performance and training-set size.
 Tag:
   - Gram-negative bacteria
   - ESKAPE
@@ -49,8 +50,8 @@ Docker Architecture:
   - AMD64
   - ARM64
 Apptainer: https://models-sif.s3.eu-north-1.amazonaws.com/eos21dr_v6.sif
-Model Size: 179.0
-Environment Size: 7923.0
+Model Size: 180.0
+Environment Size: 7954.0
 Image Size: 3931.08
 Computational Performance 1: 46.35
 Computational Performance 2: 37.0
