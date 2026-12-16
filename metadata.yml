@@ -22,9 +22,10 @@ Output:
   - Score
 Output Dimension: 10
 Output Consistency: Fixed
-Interpretation: Probability of antimicrobial activity against Acinetobacter 
-  baumannii from 9 ChEMBL-trained sub-models, plus a consensus score weighted by
-  sub-model performance and training-set size.
+Interpretation: Rank score (calibrated against 50K drug-like molecules; 0.65 beats 99% of 
+  them) for antimicrobial activity against Acinetobacter baumannii from 9 
+  ChEMBL-trained sub-models, plus a consensus score weighted by sub-model 
+  performance and training-set size.
 Tag:
   - Gram-negative bacteria
   - ESKAPE
