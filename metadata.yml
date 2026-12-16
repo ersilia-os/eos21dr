@@ -22,9 +22,9 @@ Output:
   - Score
 Output Dimension: 10
 Output Consistency: Fixed
-Interpretation: Rank score (calibrated against 50K drug-like molecules; 0.65 beats 99% of 
-  them) for antimicrobial activity against Acinetobacter baumannii from 9 
-  ChEMBL-trained sub-models, plus a consensus score weighted by sub-model 
+Interpretation: Rank score (calibrated against 50K drug-like molecules; 0.65 
+  beats 99% of them) for antimicrobial activity against Acinetobacter baumannii 
+  from 9 ChEMBL-trained sub-models, plus a consensus score weighted by sub-model
   performance and training-set size.
 Tag:
   - Gram-negative bacteria
@@ -52,7 +52,7 @@ Docker Architecture:
   - ARM64
 Apptainer: https://models-sif.s3.eu-north-1.amazonaws.com/eos21dr_v1.sif
 Model Size: 180.0
-Environment Size: 7954.0
+Environment Size: 7967.0
 Image Size: 3939.13
 Computational Performance 1: 49.04
 Computational Performance 2: 38.96
